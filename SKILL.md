@@ -1,6 +1,6 @@
 ---
 name: push-back
-description: Reality-checks the premise before executing big or complex requests. Catches XY problems, over-engineering, and simpler alternatives once—then respects your call.
+description: Use before executing any multi-step build, architecture decision, multi-file refactor, or custom implementation of something a built-in or standard library already does. Reality-checks the premise first — catches XY problems, over-engineering, and hidden risks — raises the objection once, then fully commits to whatever the user decides. Skip for trivial or single-step requests.
 ---
 
 # Push Back
